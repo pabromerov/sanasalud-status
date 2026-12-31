@@ -4,16 +4,16 @@
     "url": "https://www.sanasalud.cl",
     "icon": "https://icons.duckduckgo.com/ip3/www.sanasalud.cl.ico",
     "slug": "sitio-principal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.50%",
     "time": 3595,
-    "timeDay": 4657,
-    "timeWeek": 4357,
-    "timeMonth": 4005,
+    "timeDay": 4250,
+    "timeWeek": 4535,
+    "timeMonth": 3984,
     "timeYear": 3595,
     "dailyMinutesDown": {
       "2026-07-25": 123,
@@ -22,7 +22,8 @@
       "2026-08-27": 49,
       "2026-08-30": 71,
       "2026-08-29": 175,
-      "2026-09-30": 237
+      "2026-09-30": 237,
+      "2026-12-31": 0
     }
   },
   {
@@ -34,7 +35,7 @@
     "uptime": "0.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -42,7 +43,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 253,
+      "2026-12-31": 198,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -217,9 +219,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2172,
-    "timeDay": 2004,
-    "timeWeek": 1925,
-    "timeMonth": 2601,
+    "timeDay": 2261,
+    "timeWeek": 1965,
+    "timeMonth": 2658,
     "timeYear": 2172,
     "dailyMinutesDown": {}
   }
