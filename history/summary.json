@@ -4,16 +4,16 @@
     "url": "https://www.sanasalud.cl",
     "icon": "https://icons.duckduckgo.com/ip3/www.sanasalud.cl.ico",
     "slug": "sitio-principal",
-    "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "95.41%",
-    "uptimeWeek": "99.34%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "99.47%",
+    "status": "up",
+    "uptime": "99.10%",
+    "uptimeDay": "35.41%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "99.10%",
     "time": 3595,
-    "timeDay": 0,
-    "timeWeek": 4535,
-    "timeMonth": 4005,
+    "timeDay": 3490,
+    "timeWeek": 4386,
+    "timeMonth": 3989,
     "timeYear": 3595,
     "dailyMinutesDown": {
       "2026-07-25": 123,
@@ -23,7 +23,7 @@
       "2026-08-30": 71,
       "2026-08-29": 175,
       "2026-09-30": 237,
-      "2026-12-31": 66
+      "2026-12-31": 930
     }
   },
   {
@@ -43,7 +43,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 264,
+      "2026-12-31": 1128,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
